@@ -15,7 +15,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/CloudlessMoon/JSCoreKit", .upToNextMinor(from: "3.0.0")),
+        .package(url: "https://github.com/CloudlessMoon/JSCoreKit", .upToNextMajor(from: "3.0.0")),
     ],
     targets: [
         .target(

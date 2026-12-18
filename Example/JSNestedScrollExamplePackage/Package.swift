@@ -13,11 +13,11 @@ let package = Package(
     ],
     dependencies: [
         .package(path: "../.."),
-        .package(url: "https://github.com/CoderMJLee/MJRefresh", .upToNextMinor(from: "3.7.9")),
-        .package(url: "https://github.com/SnapKit/SnapKit", .upToNextMinor(from: "5.7.1")),
-        .package(url: "https://github.com/devxoul/Then", .upToNextMinor(from: "3.0.0")),
+        .package(url: "https://github.com/CoderMJLee/MJRefresh", .upToNextMajor(from: "3.0.0")),
+        .package(url: "https://github.com/SnapKit/SnapKit", .upToNextMajor(from: "5.0.0")),
+        .package(url: "https://github.com/devxoul/Then", .upToNextMajor(from: "3.0.0")),
         .package(url: "https://github.com/SimplyDanny/SwiftLintPlugins", .upToNextMinor(from: "0.65.1")),
-        .package(url: "https://github.com/LookInsideApp/LookInside-Release.git", .upToNextMinor(from: "1.2.0"))
+        .package(url: "https://github.com/LookInsideApp/LookInside-Release.git", .upToNextMajor(from: "1.0.0"))
     ],
     targets: [
         .target(
