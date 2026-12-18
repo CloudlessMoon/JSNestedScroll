@@ -6,7 +6,6 @@
 //
 
 import UIKit
-import QMUIKit
 
 @main
 class AppDelegate: UIResponder, UIApplicationDelegate {
@@ -24,7 +23,7 @@ extension AppDelegate {
     
    private func configWindow() {
         self.window = UIWindow(frame: UIScreen.main.bounds)
-        self.window?.rootViewController = QMUINavigationController(rootViewController: NestedScrollViewController())
+        self.window?.rootViewController = UINavigationController(rootViewController: NestedScrollViewController())
         self.window?.makeKeyAndVisible()
     }
     

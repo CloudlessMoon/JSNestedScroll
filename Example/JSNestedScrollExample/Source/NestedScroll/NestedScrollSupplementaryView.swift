@@ -7,13 +7,13 @@
 
 import UIKit
 import JSNestedScroll
-import QMUIKit
 import SnapKit
+import Then
 
 class NestedScrollSupplementaryView: UIView {
     
-    lazy var label: QMUILabel = {
-        return QMUILabel().then {
+    lazy var label: UILabel = {
+        return UILabel().then {
             $0.text = "middle"
             $0.textColor = .black
             $0.textAlignment = .center

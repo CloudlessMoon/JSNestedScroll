@@ -7,6 +7,7 @@
 
 import UIKit
 import JSCoreKit
+import JSNestedScrollObjC
 
 internal typealias NestedScrollDidScrollHandler = (UIScrollView) -> Void
 

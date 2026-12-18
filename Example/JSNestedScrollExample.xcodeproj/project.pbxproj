@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		278DC77BB4C371BE60F98BA7 /* Pods_JSNestedScrollExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2AE61C12FE61A24ED41F34BE /* Pods_JSNestedScrollExample.framework */; };
+		DD08ABC4E17CE082E3AC4C77 /* JSNestedScrollExampleDeps in Frameworks */ = {isa = PBXBuildFile; productRef = A52236041185A0C13A301B65 /* JSNestedScrollExampleDeps */; };
 		7A5CB173291897F6003EEF21 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7A5CB172291897F6003EEF21 /* Assets.xcassets */; };
 		7A5CB176291897F6003EEF21 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7A5CB174291897F6003EEF21 /* LaunchScreen.storyboard */; };
 		7A9263222919DEDE00A1EBC4 /* video.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 7A9263212919DEDE00A1EBC4 /* video.mp4 */; };
@@ -17,12 +17,9 @@
 		7AFC10AE2918B7C800726999 /* NestedScrollListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AFC10A62918B7C800726999 /* NestedScrollListView.swift */; };
 		7AFC10AF2918B7C800726999 /* NestedScrollSupplementaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AFC10A72918B7C800726999 /* NestedScrollSupplementaryView.swift */; };
 		7AFC10B02918B7C800726999 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AFC10AA2918B7C800726999 /* AppDelegate.swift */; };
-		7AFC10B12918B7C800726999 /* QMUIConfigurationTemplate.m in Sources */ = {isa = PBXBuildFile; fileRef = 7AFC10AB2918B7C800726999 /* QMUIConfigurationTemplate.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		282D5557AC139407453D9B8D /* Pods-JSNestedScrollExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JSNestedScrollExample.release.xcconfig"; path = "Target Support Files/Pods-JSNestedScrollExample/Pods-JSNestedScrollExample.release.xcconfig"; sourceTree = "<group>"; };
-		2AE61C12FE61A24ED41F34BE /* Pods_JSNestedScrollExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JSNestedScrollExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		7A5CB166291897F5003EEF21 /* JSNestedScrollExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JSNestedScrollExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7A5CB172291897F6003EEF21 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		7A5CB175291897F6003EEF21 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -34,10 +31,7 @@
 		7AFC10A62918B7C800726999 /* NestedScrollListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NestedScrollListView.swift; sourceTree = "<group>"; };
 		7AFC10A72918B7C800726999 /* NestedScrollSupplementaryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NestedScrollSupplementaryView.swift; sourceTree = "<group>"; };
 		7AFC10A82918B7C800726999 /* JSNestedScrollExample-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "JSNestedScrollExample-Bridging-Header.h"; sourceTree = "<group>"; };
-		7AFC10A92918B7C800726999 /* QMUIConfigurationTemplate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = QMUIConfigurationTemplate.h; sourceTree = "<group>"; };
 		7AFC10AA2918B7C800726999 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		7AFC10AB2918B7C800726999 /* QMUIConfigurationTemplate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = QMUIConfigurationTemplate.m; sourceTree = "<group>"; };
-		91D948E5876881A3A787E643 /* Pods-JSNestedScrollExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JSNestedScrollExample.debug.xcconfig"; path = "Target Support Files/Pods-JSNestedScrollExample/Pods-JSNestedScrollExample.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -45,7 +39,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				278DC77BB4C371BE60F98BA7 /* Pods_JSNestedScrollExample.framework in Frameworks */,
+				DD08ABC4E17CE082E3AC4C77 /* JSNestedScrollExampleDeps in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -57,7 +51,6 @@
 			children = (
 				7A5CB168291897F5003EEF21 /* JSNestedScrollExample */,
 				7A5CB167291897F5003EEF21 /* Products */,
-				A09F8D7F1B629985AF8BFB03 /* Pods */,
 				FFED59AB6BF762149A432340 /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -123,26 +116,14 @@
 		7AFC10B32918B80400726999 /* Common */ = {
 			isa = PBXGroup;
 			children = (
-				7AFC10A92918B7C800726999 /* QMUIConfigurationTemplate.h */,
-				7AFC10AB2918B7C800726999 /* QMUIConfigurationTemplate.m */,
 				7AFC10A82918B7C800726999 /* JSNestedScrollExample-Bridging-Header.h */,
 			);
 			path = Common;
 			sourceTree = "<group>";
 		};
-		A09F8D7F1B629985AF8BFB03 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				91D948E5876881A3A787E643 /* Pods-JSNestedScrollExample.debug.xcconfig */,
-				282D5557AC139407453D9B8D /* Pods-JSNestedScrollExample.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		FFED59AB6BF762149A432340 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				2AE61C12FE61A24ED41F34BE /* Pods_JSNestedScrollExample.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -154,19 +135,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 7A5CB17A291897F6003EEF21 /* Build configuration list for PBXNativeTarget "JSNestedScrollExample" */;
 			buildPhases = (
-				E9BB391DDD4BC5A9ED8E88B1 /* [CP] Check Pods Manifest.lock */,
 				7A5CB162291897F5003EEF21 /* Sources */,
 				7A5CB163291897F5003EEF21 /* Frameworks */,
 				7A5CB164291897F5003EEF21 /* Resources */,
-				59FD4F00B6B6AA99C9371702 /* [CP] Copy Pods Resources */,
-				7A2FA1AA2DBF2E71006966BE /* ShellScript */,
-				7E546D557EAC7FE11AB6BFF9 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = JSNestedScrollExample;
+			packageProductDependencies = (
+				A52236041185A0C13A301B65 /* JSNestedScrollExampleDeps */,
+			);
 			productName = JSNestedScrollExample;
 			productReference = 7A5CB166291897F5003EEF21 /* JSNestedScrollExample.app */;
 			productType = "com.apple.product-type.application";
@@ -197,6 +177,9 @@
 			);
 			mainGroup = 7A5CB15D291897F5003EEF21;
 			productRefGroup = 7A5CB167291897F5003EEF21 /* Products */;
+			packageReferences = (
+				E887754B2BBBEF3EAE1F5157 /* XCLocalSwiftPackageReference "JSNestedScrollExamplePackage" */,
+			);
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -220,87 +203,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		59FD4F00B6B6AA99C9371702 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-JSNestedScrollExample/Pods-JSNestedScrollExample-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-JSNestedScrollExample/Pods-JSNestedScrollExample-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JSNestedScrollExample/Pods-JSNestedScrollExample-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		7A2FA1AA2DBF2E71006966BE /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "${PODS_ROOT}/SwiftLint/swiftlint --strict\n";
-		};
-		7E546D557EAC7FE11AB6BFF9 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-JSNestedScrollExample/Pods-JSNestedScrollExample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-JSNestedScrollExample/Pods-JSNestedScrollExample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JSNestedScrollExample/Pods-JSNestedScrollExample-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		E9BB391DDD4BC5A9ED8E88B1 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-JSNestedScrollExample-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -310,7 +212,6 @@
 			files = (
 				7AFC10B02918B7C800726999 /* AppDelegate.swift in Sources */,
 				7AFC10AD2918B7C800726999 /* NestedScrollViewController.swift in Sources */,
-				7AFC10B12918B7C800726999 /* QMUIConfigurationTemplate.m in Sources */,
 				7AFC10AC2918B7C800726999 /* NestedScrollFloatingView.swift in Sources */,
 				7AFC10AF2918B7C800726999 /* NestedScrollSupplementaryView.swift in Sources */,
 				7AFC10AE2918B7C800726999 /* NestedScrollListView.swift in Sources */,
@@ -381,7 +282,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -435,7 +336,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -447,7 +348,6 @@
 		};
 		7A5CB17B291897F6003EEF21 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 91D948E5876881A3A787E643 /* Pods-JSNestedScrollExample.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -479,8 +379,8 @@
 		};
 		7A5CB17C291897F6003EEF21 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 282D5557AC139407453D9B8D /* Pods-JSNestedScrollExample.release.xcconfig */;
 			buildSettings = {
+				EXCLUDED_ARCHS = "SwiftLintBuildToolPlugin* LookInsideServer*";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_MODULES = YES;
@@ -530,6 +430,22 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+/* Begin XCLocalSwiftPackageReference section */
+		E887754B2BBBEF3EAE1F5157 /* XCLocalSwiftPackageReference "JSNestedScrollExamplePackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = JSNestedScrollExamplePackage;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A52236041185A0C13A301B65 /* JSNestedScrollExampleDeps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E887754B2BBBEF3EAE1F5157 /* XCLocalSwiftPackageReference "JSNestedScrollExamplePackage" */;
+			productName = JSNestedScrollExampleDeps;
+		};
+/* End XCSwiftPackageProductDependency section */
+
 	};
 	rootObject = 7A5CB15E291897F5003EEF21 /* Project object */;
 }
+

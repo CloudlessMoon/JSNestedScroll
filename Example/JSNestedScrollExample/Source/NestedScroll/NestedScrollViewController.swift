@@ -8,10 +8,9 @@
 import UIKit
 import JSNestedScroll
 import Then
-import QMUIKit
 import MJRefresh
 
-class NestedScrollViewController: QMUICommonViewController {
+class NestedScrollViewController: UIViewController {
     
     lazy var nestedScrollView: NestedScrollView = {
         return NestedScrollView().then {
@@ -53,6 +52,10 @@ class NestedScrollViewController: QMUICommonViewController {
         self.nestedScrollView.floatingView = self.floatingView
         self.nestedScrollView.contentView = self.contentView
         
+        self.title = "嵌套滚动组件"
+        self.navigationItem.rightBarButtonItems = [UIBarButtonItem(title: "滚动", style: .plain, target: self, action: #selector(self.onPressScroll)),
+                                                   UIBarButtonItem(title: "刷新", style: .plain, target: self, action: #selector(self.onPressRefresh))]
+        
         self.nestedScrollView.mj_header = MJRefreshStateHeader { [weak self] in
             guard let self = self else { return }
             DispatchQueue.main.asyncAfter(deadline: .now() + 1.0, execute: {
@@ -77,13 +80,6 @@ class NestedScrollViewController: QMUICommonViewController {
         self.nestedScrollView.frame = self.view.bounds
     }
     
-    override func setupNavigationItems() {
-        super.setupNavigationItems()
-        self.title = "嵌套滚动组件"
-        
-        self.navigationItem.rightBarButtonItems = [UIBarButtonItem.qmui_item(withTitle: "滚动", target: self, action: #selector(self.onPressScroll)),
-                                                   UIBarButtonItem.qmui_item(withTitle: "刷新", target: self, action: #selector(self.onPressRefresh))]
-    }
     
     override var preferredStatusBarStyle: UIStatusBarStyle {
         if #available(iOS 13.0, *) {
@@ -93,17 +89,6 @@ class NestedScrollViewController: QMUICommonViewController {
         }
     }
     
-    override func preferredNavigationBarHidden() -> Bool {
-        return false
-    }
-    
-    override func shouldCustomizeNavigationBarTransitionIfHideable() -> Bool {
-        return true
-    }
-    
-    override func qmui_navigationBarBackgroundImage() -> UIImage? {
-        return UIImage.qmui_image(with: UIColor.white.withAlphaComponent(1.0))
-    }
     
 }
 

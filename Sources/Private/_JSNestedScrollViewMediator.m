@@ -7,8 +7,8 @@
 
 #import "_JSNestedScrollViewMediator.h"
 #import <WebKit/WKWebView.h>
-#import "JSCoreMacroMethod.h"
-#import "JSCoreMacroVariable.h"
+#import <JSCoreKit/JSCoreMacroMethod.h>
+#import <JSCoreKit/JSCoreMacroVariable.h>
 
 @interface UIScrollView (_JSNestedScrollViewMediator)
 

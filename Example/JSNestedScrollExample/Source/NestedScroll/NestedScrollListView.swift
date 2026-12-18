@@ -6,13 +6,13 @@
 //
 
 import UIKit
-import QMUIKit
 import JSNestedScroll
+import Then
 
-class NestedScrollListView: UIView, QMUITableViewDataSource, QMUITableViewDelegate {
+class NestedScrollListView: UIView, UITableViewDataSource, UITableViewDelegate {
     
-    lazy var tableView: QMUITableView = {
-        return QMUITableView().then {
+    lazy var tableView: UITableView = {
+        return UITableView().then {
             $0.backgroundColor = UIColor.clear
         }
     }()
@@ -33,7 +33,7 @@ class NestedScrollListView: UIView, QMUITableViewDataSource, QMUITableViewDelega
         super.init(frame: frame)
         self.addSubview(self.tableView)
         
-        self.tableView.register(QMUITableViewCell.self, forCellReuseIdentifier: "\(QMUITableViewCell.self)")
+        self.tableView.register(UITableViewCell.self, forCellReuseIdentifier: "\(UITableViewCell.self)")
         
         self.tableView.dataSource = self
         self.tableView.delegate = self
@@ -54,7 +54,7 @@ class NestedScrollListView: UIView, QMUITableViewDataSource, QMUITableViewDelega
     }
     
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        let cell = tableView.dequeueReusableCell(withIdentifier: "\(QMUITableViewCell.self)", for: indexPath)
+        let cell = tableView.dequeueReusableCell(withIdentifier: "\(UITableViewCell.self)", for: indexPath)
         cell.textLabel?.text = "\(self.textPrefix) - \(indexPath.row)"
         cell.textLabel?.textColor = .black
         cell.backgroundColor = .clear
